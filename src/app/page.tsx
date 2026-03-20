@@ -1,8 +1,13 @@
+"use client";
+
+import { BookingWizard } from "@/ui/booking-wizard";
+import { LoadingBlock } from "@/ui/empty-state";
+import { useSalon } from "@/data/salon-store";
+
 export default function HomePage() {
-  return (
-    <main className="p-8">
-      <h1>Atelier Mira</h1>
-      <p>Local salon desk.</p>
-    </main>
-  );
+  const { hydrated } = useSalon();
+  if (!hydrated) {
+    return <LoadingBlock />;
+  }
+  return <BookingWizard />;
 }
