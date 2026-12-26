@@ -22,7 +22,7 @@ Open [http://localhost:3000](http://localhost:3000).
 - Restore the seeded salon week if the book gets messy
 - Storage errors surface in-page if `localStorage` is blocked
 
-No auth, no payments, no restaurant table holds.
+Bookings are local demonstrations; accounts and payment processing are outside the current scope.
 
 ## Stack
 
